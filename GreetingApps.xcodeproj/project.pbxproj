@@ -7,24 +7,24 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		CE248D282EFC349800BAF3B1 /* GreetingApps.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GreetingApps.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE9511842EFCBA8B00C611FD /* GreetingApps.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GreetingApps.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		CE248D3A2EFC349E00BAF3B1 /* Exceptions for "GreetingApps" folder in "GreetingApps" target */ = {
+		CE9511822EFCB9FA00C611FD /* Exceptions for "GreetingApps" folder in "GreetingApps" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				Info.plist,
+				"Supporting Files/Info.plist",
 			);
 			target = CE248D272EFC349800BAF3B1 /* GreetingApps */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		CE248D2A2EFC349800BAF3B1 /* GreetingApps */ = {
+		CE9511712EFCB9FA00C611FD /* GreetingApps */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				CE248D3A2EFC349E00BAF3B1 /* Exceptions for "GreetingApps" folder in "GreetingApps" target */,
+				CE9511822EFCB9FA00C611FD /* Exceptions for "GreetingApps" folder in "GreetingApps" target */,
 			);
 			path = GreetingApps;
 			sourceTree = "<group>";
@@ -45,17 +45,9 @@
 		CE248D1F2EFC349800BAF3B1 = {
 			isa = PBXGroup;
 			children = (
-				CE248D2A2EFC349800BAF3B1 /* GreetingApps */,
-				CE248D292EFC349800BAF3B1 /* Products */,
+				CE9511712EFCB9FA00C611FD /* GreetingApps */,
+				CE9511842EFCBA8B00C611FD /* GreetingApps.app */,
 			);
-			sourceTree = "<group>";
-		};
-		CE248D292EFC349800BAF3B1 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				CE248D282EFC349800BAF3B1 /* GreetingApps.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -74,13 +66,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				CE248D2A2EFC349800BAF3B1 /* GreetingApps */,
+				CE9511712EFCB9FA00C611FD /* GreetingApps */,
 			);
 			name = GreetingApps;
 			packageProductDependencies = (
 			);
 			productName = GreetingApps;
-			productReference = CE248D282EFC349800BAF3B1 /* GreetingApps.app */;
+			productReference = CE9511842EFCBA8B00C611FD /* GreetingApps.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -108,7 +100,7 @@
 			mainGroup = CE248D1F2EFC349800BAF3B1;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = CE248D292EFC349800BAF3B1 /* Products */;
+			productRefGroup = CE248D1F2EFC349800BAF3B1;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -147,7 +139,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 46FZR62FAS;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = GreetingApps/Info.plist;
+				INFOPLIST_FILE = "GreetingApps/Supporting Files/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -179,7 +171,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 46FZR62FAS;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = GreetingApps/Info.plist;
+				INFOPLIST_FILE = "GreetingApps/Supporting Files/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
